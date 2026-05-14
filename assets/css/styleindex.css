@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Nunito", sans-serif;
+}
+header{
+    width: 100%;
+    background-color: #F8FBFCF2;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin: auto;
+    max-width: 1600px;
+}
+.iconheader{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0.3rem;
+}
+
+.centerheader{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    
+}
+.rightheader{
+    display: flex;
+    flex-direction: row;
+}
+
+.rightheader div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.btn{
+    text-decoration: none;
+    font-size: 1.3rem;
+    padding: 0.8rem;
+}
+.btninicio{
+    background-color: #DAEDFB;
+    border-radius: 13.5px;
+    color: #186DAA;
+}
+
+.btnconteudo{
+    color: #172436 ;
+}
+
+.btnentrar{
+    color: #172436;
+
+}
+.btncadastrar{
+    color: #FFFFFF;
+    border-radius: 13.5px;
+}
+.diventrar{
+    background: linear-gradient(to right, #1B78BB, #25A5D0);
+    padding: 0.5rem;
+    border-radius: 13.5px;
+}
+.textgreen{
+    color: #2C9664;
+}
+.textblue {
+    color: #186DAA;
+}
+
+.firsthome{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5rem 1rem;
+    flex-direction: row;
+    background: linear-gradient(to right, #E8F4FC, #E8F7F0);
+    background-color: #E0F5EB;
+}
+
+
+.mainentrar{
+    background: linear-gradient(to right, #E8F4FC, #E8F7F0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 90vh;
+}
+
+.cardlogin{
+    background-color: rgba(255, 255, 255, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 2rem;
+    border-radius: 18px;
+    width: 90%;
+    max-width: 450px;
+}
+
+.logintitle p, .inputgroup p, .alogar p{
+    color: rgba(67, 86, 112, 1);
+}
+
+.logintitle{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.inputgroup{
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    width: 100%;
+    font-size: 700;
+    margin: 0.1rem;
+}
+
+.alogar{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+.alogar a{
+    text-decoration: none;
+    color: #186DAA;
+    font-weight: bold;
+}
+
+.inputgroup input{
+    background-color: rgba(248, 251, 252, 1) ;
+    outline: none;
+    line-height: 4;
+    border-radius: 16px;
+    border: 1px solid #CDDBE4;
+}
+
+.tagfirsthome{
+    background-color: #E0F5EB ;
+    display: inline-block;
+    padding: 8px;
+}
+
+.icon{
+    background: linear-gradient(to right, rgba(48, 166, 111, 1), rgba(57, 172, 143, 1));
+    padding: 0.8rem;
+    border-radius: 18px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.iconlogin{
+    background: linear-gradient(to right, #1B78BB, #25A5D0);
+
+}
+
+.btncardregistro{
+    background: linear-gradient(to right, #1B78BB, #25A5D0);
+    padding: 0.6rem;
+    color: #FFFFFF ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    width: 100%;
+}
+
+
+.btnregistro{
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.secondfisrt img{
+    width: 80%;
+    
+}
+
+.btnsair{
+    text-decoration: none;
+    color: #186DAA;
+    border: 2px solid #186DAA;
+    border-radius: 13.5px;
+}
+
+.horarios{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.hora{
+    display: flex;
+    padding: 1em;
+    background-color: #F8FBFC ;
+    border: 2px solid #CDDBE4;
+    border-radius: 13.5px ;
+}
+
+.btnentrarmain{
+    background-color: ;
+}
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: #EBF1F466;
+    padding: 1.5rem 0.5rem;
+}
+
+.leftfooter{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+}
+
+@media (max-width: 450px){
+}
